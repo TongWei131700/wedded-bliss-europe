@@ -1,0 +1,53 @@
+.head {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  &-left {
+    &-grass {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 269px;
+      height: 364px;
+      background-repeat: no-repeat;
+      background-size: 100% 100%;
+    }
+    &-flower {
+      position: absolute;
+      top: 125px;
+      left: 48px;
+      width: 200px;
+      height: 200px;
+      background-repeat: no-repeat;
+      background-size: 100% 100%;
+    }
+  }
+  &-right {
+    &-grass {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 269px;
+      height: 364px;
+      background-repeat: no-repeat;
+      background-size: 100% 100%;
+    }
+    &-flower {
+      position: absolute;
+      top: 125px;
+      right: 48px;
+      width: 200px;
+      height: 200px;
+      background-repeat: no-repeat;
+      background-size: 100% 100%;
+    }
+  }
+  &-content {
+    position: absolute;
+    top: 130px;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    object-fit: contain;
+  }
+}
